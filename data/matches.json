@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T03:28:34.035Z",
+  "updatedAt": "2026-12-07T15:15:35.214Z",
   "matches": [
     {
       "id": 558810,
@@ -212,22 +212,22 @@
       "awayGoals": 0
     },
     {
-      "id": 559607,
-      "competition": "Ligue 1",
-      "date": "2026-12-06T19:45:00Z",
-      "status": "FINISHED",
-      "home": "Marseille",
-      "away": "Nice",
-      "homeGoals": 1,
-      "awayGoals": 0
-    },
-    {
       "id": 558505,
       "competition": "Serie A",
       "date": "2026-12-06T19:45:00Z",
       "status": "FINISHED",
       "home": "Milan",
       "away": "Parma",
+      "homeGoals": 1,
+      "awayGoals": 0
+    },
+    {
+      "id": 559607,
+      "competition": "Ligue 1",
+      "date": "2026-12-06T19:45:00Z",
+      "status": "FINISHED",
+      "home": "Marseille",
+      "away": "Nice",
       "homeGoals": 1,
       "awayGoals": 0
     },
@@ -412,16 +412,6 @@
       "awayGoals": null
     },
     {
-      "id": 575415,
-      "competition": "UEFA Champions League",
-      "date": "2026-12-08T20:00:00Z",
-      "status": "TIMED",
-      "home": "Barça",
-      "away": "Man City",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
       "id": 575421,
       "competition": "UEFA Champions League",
       "date": "2026-12-08T20:00:00Z",
@@ -458,6 +448,16 @@
       "status": "TIMED",
       "home": "Roma",
       "away": "Sporting CP",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": 575415,
+      "competition": "UEFA Champions League",
+      "date": "2026-12-08T20:00:00Z",
+      "status": "TIMED",
+      "home": "Barça",
+      "away": "Man City",
       "homeGoals": null,
       "awayGoals": null
     },
