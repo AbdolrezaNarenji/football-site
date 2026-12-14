@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T05:03:54.265Z",
+  "updatedAt": "2026-12-14T22:34:32.764Z",
   "matches": [
     {
       "id": 558805,
@@ -52,16 +52,6 @@
       "awayGoals": 0
     },
     {
-      "id": 558495,
-      "competition": "Serie A",
-      "date": "2026-12-13T14:00:00Z",
-      "status": "FINISHED",
-      "home": "Inter",
-      "away": "Torino",
-      "homeGoals": 3,
-      "awayGoals": 3
-    },
-    {
       "id": 560688,
       "competition": "Premier League",
       "date": "2026-12-13T14:00:00Z",
@@ -90,6 +80,16 @@
       "away": "Everton",
       "homeGoals": 2,
       "awayGoals": 1
+    },
+    {
+      "id": 558495,
+      "competition": "Serie A",
+      "date": "2026-12-13T14:00:00Z",
+      "status": "FINISHED",
+      "home": "Inter",
+      "away": "Torino",
+      "homeGoals": 3,
+      "awayGoals": 3
     },
     {
       "id": 560682,
@@ -132,16 +132,6 @@
       "awayGoals": 1
     },
     {
-      "id": 567379,
-      "competition": "Primeira Liga",
-      "date": "2026-12-13T15:30:00Z",
-      "status": "FINISHED",
-      "home": "Moreirense",
-      "away": "Famalicão",
-      "homeGoals": 2,
-      "awayGoals": 2
-    },
-    {
       "id": 567377,
       "competition": "Primeira Liga",
       "date": "2026-12-13T15:30:00Z",
@@ -150,6 +140,16 @@
       "away": "CD Nacional",
       "homeGoals": 0,
       "awayGoals": 1
+    },
+    {
+      "id": 567379,
+      "competition": "Primeira Liga",
+      "date": "2026-12-13T15:30:00Z",
+      "status": "FINISHED",
+      "home": "Moreirense",
+      "away": "Famalicão",
+      "homeGoals": 2,
+      "awayGoals": 2
     },
     {
       "id": 558807,
