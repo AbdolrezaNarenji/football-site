@@ -1,53 +1,53 @@
 {
-  "updatedAt": "2026-12-15T16:47:21.330Z",
+  "updatedAt": "2026-12-16T08:03:11.787Z",
   "matches": [
     {
-      "id": 558497,
+      "id": 558482,
       "competition": "Serie A",
-      "date": "2026-12-14T17:30:00Z",
+      "date": "2026-12-18T17:30:00Z",
       "status": "TIMED",
-      "home": "Atalanta",
-      "away": "Genoa",
+      "home": "Frosinone",
+      "away": "Lazio",
       "homeGoals": null,
       "awayGoals": null
     },
     {
-      "id": 558496,
+      "id": 558794,
+      "competition": "Eredivisie",
+      "date": "2026-12-18T19:00:00Z",
+      "status": "TIMED",
+      "home": "Telstar",
+      "away": "Willem II",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": 565894,
+      "competition": "Bundesliga",
+      "date": "2026-12-18T19:30:00Z",
+      "status": "TIMED",
+      "home": "Bayern",
+      "away": "Bremen",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": 558486,
       "competition": "Serie A",
-      "date": "2026-12-14T19:45:00Z",
+      "date": "2026-12-18T19:45:00Z",
       "status": "TIMED",
-      "home": "Juventus",
-      "away": "Monza",
+      "home": "Lecce",
+      "away": "Inter",
       "homeGoals": null,
       "awayGoals": null
     },
     {
-      "id": 564778,
-      "competition": "Primera Division",
-      "date": "2026-12-14T20:00:00Z",
-      "status": "TIMED",
-      "home": "Espanyol",
-      "away": "Celta",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "id": 560684,
-      "competition": "Premier League",
-      "date": "2026-12-14T20:00:00Z",
-      "status": "TIMED",
-      "home": "Hull City",
-      "away": "Tottenham",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "id": 567381,
-      "competition": "Primeira Liga",
-      "date": "2026-12-14T20:15:00Z",
-      "status": "TIMED",
-      "home": "SL Benfica",
-      "away": "Braga",
+      "id": 562021,
+      "competition": "Championship",
+      "date": "2026-12-18T20:00:00Z",
+      "status": "SCHEDULED",
+      "home": "West Brom",
+      "away": "Sheffield Utd",
       "homeGoals": null,
       "awayGoals": null
     }
