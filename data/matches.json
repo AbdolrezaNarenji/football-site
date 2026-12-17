@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:56:03.905Z",
+  "updatedAt": "2026-12-17T07:16:40.502Z",
   "matches": [
     {
       "id": 558482,
@@ -92,22 +92,22 @@
       "awayGoals": null
     },
     {
-      "id": 562023,
-      "competition": "Championship",
-      "date": "2026-12-19T12:30:00Z",
-      "status": "SCHEDULED",
-      "home": "Swansea",
-      "away": "Preston NE",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
       "id": 560695,
       "competition": "Premier League",
       "date": "2026-12-19T12:30:00Z",
       "status": "TIMED",
       "home": "Brentford",
       "away": "Newcastle",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": 562023,
+      "competition": "Championship",
+      "date": "2026-12-19T12:30:00Z",
+      "status": "SCHEDULED",
+      "home": "Swansea",
+      "away": "Preston NE",
       "homeGoals": null,
       "awayGoals": null
     },
