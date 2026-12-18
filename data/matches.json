@@ -1,75 +1,55 @@
 {
-  "updatedAt": "2026-12-18T18:05:51.173Z",
+  "updatedAt": "2026-12-18T21:57:09.636Z",
   "matches": [
     {
       "id": 558482,
       "competition": "Serie A",
       "date": "2026-12-18T17:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "home": "Frosinone",
       "away": "Lazio",
-      "homeGoals": 0,
-      "awayGoals": 0
+      "homeGoals": 2,
+      "awayGoals": 6
     },
     {
       "id": 558794,
       "competition": "Eredivisie",
       "date": "2026-12-18T19:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Telstar",
       "away": "Willem II",
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 2,
+      "awayGoals": 0
     },
     {
       "id": 565894,
       "competition": "Bundesliga",
       "date": "2026-12-18T19:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Bayern",
       "away": "Bremen",
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 2,
+      "awayGoals": 0
     },
     {
       "id": 558486,
       "competition": "Serie A",
       "date": "2026-12-18T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Lecce",
       "away": "Inter",
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 1,
+      "awayGoals": 5
     },
     {
       "id": 562021,
       "competition": "Championship",
       "date": "2026-12-18T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "home": "West Brom",
       "away": "Sheffield Utd",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "id": 562023,
-      "competition": "Championship",
-      "date": "2026-12-19T12:30:00Z",
-      "status": "SCHEDULED",
-      "home": "Swansea",
-      "away": "Preston NE",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "id": 560695,
-      "competition": "Premier League",
-      "date": "2026-12-19T12:30:00Z",
-      "status": "TIMED",
-      "home": "Brentford",
-      "away": "Newcastle",
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 2,
+      "awayGoals": 0
     },
     {
       "id": 562014,
@@ -112,6 +92,26 @@
       "awayGoals": null
     },
     {
+      "id": 560695,
+      "competition": "Premier League",
+      "date": "2026-12-19T12:30:00Z",
+      "status": "TIMED",
+      "home": "Brentford",
+      "away": "Newcastle",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": 562023,
+      "competition": "Championship",
+      "date": "2026-12-19T12:30:00Z",
+      "status": "SCHEDULED",
+      "home": "Swansea",
+      "away": "Preston NE",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
       "id": 564797,
       "competition": "Primera Division",
       "date": "2026-12-19T13:00:00Z",
@@ -128,16 +128,6 @@
       "status": "TIMED",
       "home": "Sassuolo",
       "away": "Parma",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "id": 565896,
-      "competition": "Bundesliga",
-      "date": "2026-12-19T14:30:00Z",
-      "status": "TIMED",
-      "home": "Leverkusen",
-      "away": "Frankfurt",
       "homeGoals": null,
       "awayGoals": null
     },
@@ -172,52 +162,12 @@
       "awayGoals": null
     },
     {
-      "id": 562013,
-      "competition": "Championship",
-      "date": "2026-12-19T15:00:00Z",
-      "status": "SCHEDULED",
-      "home": "Middlesbrough",
-      "away": "Portsmouth",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "id": 562019,
-      "competition": "Championship",
-      "date": "2026-12-19T15:00:00Z",
-      "status": "SCHEDULED",
-      "home": "Wrexham",
-      "away": "QPR",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "id": 562015,
-      "competition": "Championship",
-      "date": "2026-12-19T15:00:00Z",
-      "status": "SCHEDULED",
-      "home": "Norwich",
-      "away": "Wolverhampton",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "id": 562017,
-      "competition": "Championship",
-      "date": "2026-12-19T15:00:00Z",
-      "status": "SCHEDULED",
-      "home": "Burnley",
-      "away": "Stoke",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "id": 562018,
-      "competition": "Championship",
-      "date": "2026-12-19T15:00:00Z",
-      "status": "SCHEDULED",
-      "home": "Derby County",
-      "away": "Lincoln City",
+      "id": 565896,
+      "competition": "Bundesliga",
+      "date": "2026-12-19T14:30:00Z",
+      "status": "TIMED",
+      "home": "Leverkusen",
+      "away": "Frankfurt",
       "homeGoals": null,
       "awayGoals": null
     },
@@ -262,6 +212,56 @@
       "awayGoals": null
     },
     {
+      "id": 562018,
+      "competition": "Championship",
+      "date": "2026-12-19T15:00:00Z",
+      "status": "SCHEDULED",
+      "home": "Derby County",
+      "away": "Lincoln City",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": 562019,
+      "competition": "Championship",
+      "date": "2026-12-19T15:00:00Z",
+      "status": "SCHEDULED",
+      "home": "Wrexham",
+      "away": "QPR",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": 562015,
+      "competition": "Championship",
+      "date": "2026-12-19T15:00:00Z",
+      "status": "SCHEDULED",
+      "home": "Norwich",
+      "away": "Wolverhampton",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": 562017,
+      "competition": "Championship",
+      "date": "2026-12-19T15:00:00Z",
+      "status": "SCHEDULED",
+      "home": "Burnley",
+      "away": "Stoke",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": 562013,
+      "competition": "Championship",
+      "date": "2026-12-19T15:00:00Z",
+      "status": "SCHEDULED",
+      "home": "Middlesbrough",
+      "away": "Portsmouth",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
       "id": 564791,
       "competition": "Primera Division",
       "date": "2026-12-19T15:15:00Z",
@@ -292,12 +292,12 @@
       "awayGoals": null
     },
     {
-      "id": 565898,
-      "competition": "Bundesliga",
+      "id": 560700,
+      "competition": "Premier League",
       "date": "2026-12-19T17:30:00Z",
       "status": "TIMED",
-      "home": "RB Leipzig",
-      "away": "Dortmund",
+      "home": "Liverpool",
+      "away": "Tottenham",
       "homeGoals": null,
       "awayGoals": null
     },
@@ -312,12 +312,12 @@
       "awayGoals": null
     },
     {
-      "id": 560700,
-      "competition": "Premier League",
+      "id": 565898,
+      "competition": "Bundesliga",
       "date": "2026-12-19T17:30:00Z",
       "status": "TIMED",
-      "home": "Liverpool",
-      "away": "Tottenham",
+      "home": "RB Leipzig",
+      "away": "Dortmund",
       "homeGoals": null,
       "awayGoals": null
     },
@@ -352,22 +352,22 @@
       "awayGoals": null
     },
     {
-      "id": 564793,
-      "competition": "Primera Division",
-      "date": "2026-12-19T20:00:00Z",
-      "status": "TIMED",
-      "home": "Barça",
-      "away": "Real Sociedad",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
       "id": 558799,
       "competition": "Eredivisie",
       "date": "2026-12-19T20:00:00Z",
       "status": "TIMED",
       "home": "Utrecht",
       "away": "Heerenveen",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": 564793,
+      "competition": "Primera Division",
+      "date": "2026-12-19T20:00:00Z",
+      "status": "TIMED",
+      "home": "Barça",
+      "away": "Real Sociedad",
       "homeGoals": null,
       "awayGoals": null
     },
@@ -412,6 +412,16 @@
       "awayGoals": null
     },
     {
+      "id": 558797,
+      "competition": "Eredivisie",
+      "date": "2026-12-20T13:30:00Z",
+      "status": "TIMED",
+      "home": "Feyenoord",
+      "away": "Twente",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
       "id": 558792,
       "competition": "Eredivisie",
       "date": "2026-12-20T13:30:00Z",
@@ -422,12 +432,22 @@
       "awayGoals": null
     },
     {
-      "id": 558797,
-      "competition": "Eredivisie",
-      "date": "2026-12-20T13:30:00Z",
+      "id": 558487,
+      "competition": "Serie A",
+      "date": "2026-12-20T14:00:00Z",
       "status": "TIMED",
-      "home": "Feyenoord",
-      "away": "Twente",
+      "home": "Torino",
+      "away": "Cagliari",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": 560694,
+      "competition": "Premier League",
+      "date": "2026-12-20T14:00:00Z",
+      "status": "TIMED",
+      "home": "Nottingham",
+      "away": "Everton",
       "homeGoals": null,
       "awayGoals": null
     },
@@ -458,26 +478,6 @@
       "status": "TIMED",
       "home": "Brighton Hove",
       "away": "Ipswich Town",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "id": 560694,
-      "competition": "Premier League",
-      "date": "2026-12-20T14:00:00Z",
-      "status": "TIMED",
-      "home": "Nottingham",
-      "away": "Everton",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "id": 558487,
-      "competition": "Serie A",
-      "date": "2026-12-20T14:00:00Z",
-      "status": "TIMED",
-      "home": "Torino",
-      "away": "Cagliari",
       "homeGoals": null,
       "awayGoals": null
     },
@@ -522,22 +522,22 @@
       "awayGoals": null
     },
     {
-      "id": 560699,
-      "competition": "Premier League",
-      "date": "2026-12-20T16:30:00Z",
-      "status": "TIMED",
-      "home": "Arsenal",
-      "away": "Man United",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
       "id": 565900,
       "competition": "Bundesliga",
       "date": "2026-12-20T16:30:00Z",
       "status": "TIMED",
       "home": "Union Berlin",
       "away": "Hoffenheim",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": 560699,
+      "competition": "Premier League",
+      "date": "2026-12-20T16:30:00Z",
+      "status": "TIMED",
+      "home": "Arsenal",
+      "away": "Man United",
       "homeGoals": null,
       "awayGoals": null
     },
@@ -552,22 +552,22 @@
       "awayGoals": null
     },
     {
-      "id": 564790,
-      "competition": "Primera Division",
-      "date": "2026-12-20T17:30:00Z",
-      "status": "TIMED",
-      "home": "Alavés",
-      "away": "Elche",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
       "id": 564789,
       "competition": "Primera Division",
       "date": "2026-12-20T17:30:00Z",
       "status": "TIMED",
       "home": "Getafe",
       "away": "Levante",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": 564790,
+      "competition": "Primera Division",
+      "date": "2026-12-20T17:30:00Z",
+      "status": "TIMED",
+      "home": "Alavés",
+      "away": "Elche",
       "homeGoals": null,
       "awayGoals": null
     },
