@@ -1,16 +1,6 @@
 {
-  "updatedAt": "2026-12-20T04:56:15.053Z",
+  "updatedAt": "2026-12-20T10:48:31.860Z",
   "matches": [
-    {
-      "id": 562022,
-      "competition": "Championship",
-      "date": "2026-12-19T12:30:00Z",
-      "status": "FINISHED",
-      "home": "Birmingham",
-      "away": "West Ham",
-      "homeGoals": 0,
-      "awayGoals": 2
-    },
     {
       "id": 562024,
       "competition": "Championship",
@@ -22,14 +12,14 @@
       "awayGoals": 2
     },
     {
-      "id": 562016,
+      "id": 562022,
       "competition": "Championship",
       "date": "2026-12-19T12:30:00Z",
       "status": "FINISHED",
-      "home": "Millwall",
-      "away": "Charlton",
-      "homeGoals": 1,
-      "awayGoals": 1
+      "home": "Birmingham",
+      "away": "West Ham",
+      "homeGoals": 0,
+      "awayGoals": 2
     },
     {
       "id": 562023,
@@ -62,6 +52,16 @@
       "awayGoals": 4
     },
     {
+      "id": 562016,
+      "competition": "Championship",
+      "date": "2026-12-19T12:30:00Z",
+      "status": "FINISHED",
+      "home": "Millwall",
+      "away": "Charlton",
+      "homeGoals": 1,
+      "awayGoals": 1
+    },
+    {
       "id": 564797,
       "competition": "Primera Division",
       "date": "2026-12-19T13:00:00Z",
@@ -92,16 +92,6 @@
       "awayGoals": 1
     },
     {
-      "id": 565901,
-      "competition": "Bundesliga",
-      "date": "2026-12-19T14:30:00Z",
-      "status": "FINISHED",
-      "home": "Augsburg",
-      "away": "SC Paderborn",
-      "homeGoals": 3,
-      "awayGoals": 2
-    },
-    {
       "id": 565899,
       "competition": "Bundesliga",
       "date": "2026-12-19T14:30:00Z",
@@ -122,14 +112,14 @@
       "awayGoals": 1
     },
     {
-      "id": 560696,
-      "competition": "Premier League",
-      "date": "2026-12-19T15:00:00Z",
+      "id": 565901,
+      "competition": "Bundesliga",
+      "date": "2026-12-19T14:30:00Z",
       "status": "FINISHED",
-      "home": "Man City",
-      "away": "Hull City",
-      "homeGoals": 2,
-      "awayGoals": 1
+      "home": "Augsburg",
+      "away": "SC Paderborn",
+      "homeGoals": 3,
+      "awayGoals": 2
     },
     {
       "id": 560692,
@@ -189,6 +179,16 @@
       "home": "Norwich",
       "away": "Wolverhampton",
       "homeGoals": 3,
+      "awayGoals": 1
+    },
+    {
+      "id": 560696,
+      "competition": "Premier League",
+      "date": "2026-12-19T15:00:00Z",
+      "status": "FINISHED",
+      "home": "Man City",
+      "away": "Hull City",
+      "homeGoals": 2,
       "awayGoals": 1
     },
     {
@@ -362,22 +362,22 @@
       "awayGoals": null
     },
     {
-      "id": 558797,
-      "competition": "Eredivisie",
-      "date": "2026-12-20T13:30:00Z",
-      "status": "TIMED",
-      "home": "Feyenoord",
-      "away": "Twente",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
       "id": 558792,
       "competition": "Eredivisie",
       "date": "2026-12-20T13:30:00Z",
       "status": "TIMED",
       "home": "Cambuur",
       "away": "Groningen",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": 558797,
+      "competition": "Eredivisie",
+      "date": "2026-12-20T13:30:00Z",
+      "status": "TIMED",
+      "home": "Feyenoord",
+      "away": "Twente",
       "homeGoals": null,
       "awayGoals": null
     },
