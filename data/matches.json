@@ -1,255 +1,15 @@
 {
-  "updatedAt": "2026-12-21T22:37:41.494Z",
+  "updatedAt": "2026-12-22T03:54:53.291Z",
   "matches": [
     {
-      "id": 558798,
-      "competition": "Eredivisie",
-      "date": "2026-12-20T11:15:00Z",
+      "id": 576299,
+      "competition": "A League",
+      "date": "2026-12-21T08:00:00Z",
       "status": "FINISHED",
-      "home": "NEC",
-      "away": "Den Haag",
-      "homeGoals": 3,
-      "awayGoals": 0
-    },
-    {
-      "id": 558484,
-      "competition": "Serie A",
-      "date": "2026-12-20T11:30:00Z",
-      "status": "FINISHED",
-      "home": "Fiorentina",
-      "away": "Bologna",
-      "homeGoals": 1,
+      "home": "Macarthur",
+      "away": "CC Mariners",
+      "homeGoals": 2,
       "awayGoals": 3
-    },
-    {
-      "id": 564795,
-      "competition": "Primera Division",
-      "date": "2026-12-20T13:00:00Z",
-      "status": "FINISHED",
-      "home": "Rayo Vallecano",
-      "away": "Málaga",
-      "homeGoals": 3,
-      "awayGoals": 2
-    },
-    {
-      "id": 558797,
-      "competition": "Eredivisie",
-      "date": "2026-12-20T13:30:00Z",
-      "status": "FINISHED",
-      "home": "Feyenoord",
-      "away": "Twente",
-      "homeGoals": 1,
-      "awayGoals": 4
-    },
-    {
-      "id": 558792,
-      "competition": "Eredivisie",
-      "date": "2026-12-20T13:30:00Z",
-      "status": "FINISHED",
-      "home": "Cambuur",
-      "away": "Groningen",
-      "homeGoals": 1,
-      "awayGoals": 2
-    },
-    {
-      "id": 560694,
-      "competition": "Premier League",
-      "date": "2026-12-20T14:00:00Z",
-      "status": "FINISHED",
-      "home": "Nottingham",
-      "away": "Everton",
-      "homeGoals": 2,
-      "awayGoals": 1
-    },
-    {
-      "id": 558488,
-      "competition": "Serie A",
-      "date": "2026-12-20T14:00:00Z",
-      "status": "FINISHED",
-      "home": "Venezia FC",
-      "away": "Monza",
-      "homeGoals": 1,
-      "awayGoals": 2
-    },
-    {
-      "id": 560693,
-      "competition": "Premier League",
-      "date": "2026-12-20T14:00:00Z",
-      "status": "FINISHED",
-      "home": "Brighton Hove",
-      "away": "Ipswich Town",
-      "homeGoals": 4,
-      "awayGoals": 0
-    },
-    {
-      "id": 560697,
-      "competition": "Premier League",
-      "date": "2026-12-20T14:00:00Z",
-      "status": "FINISHED",
-      "home": "Sunderland",
-      "away": "Crystal Palace",
-      "homeGoals": 2,
-      "awayGoals": 2
-    },
-    {
-      "id": 558487,
-      "competition": "Serie A",
-      "date": "2026-12-20T14:00:00Z",
-      "status": "FINISHED",
-      "home": "Torino",
-      "away": "Cagliari",
-      "homeGoals": 1,
-      "awayGoals": 0
-    },
-    {
-      "id": 565897,
-      "competition": "Bundesliga",
-      "date": "2026-12-20T14:30:00Z",
-      "status": "FINISHED",
-      "home": "Freiburg",
-      "away": "Stuttgart",
-      "homeGoals": 2,
-      "awayGoals": 1
-    },
-    {
-      "id": 564794,
-      "competition": "Primera Division",
-      "date": "2026-12-20T15:15:00Z",
-      "status": "FINISHED",
-      "home": "Celta",
-      "away": "Atleti",
-      "homeGoals": 0,
-      "awayGoals": 2
-    },
-    {
-      "id": 567390,
-      "competition": "Primeira Liga",
-      "date": "2026-12-20T15:30:00Z",
-      "status": "FINISHED",
-      "home": "CD Nacional",
-      "away": "Moreirense",
-      "homeGoals": 1,
-      "awayGoals": 1
-    },
-    {
-      "id": 558796,
-      "competition": "Eredivisie",
-      "date": "2026-12-20T15:45:00Z",
-      "status": "FINISHED",
-      "home": "Go Ahead",
-      "away": "Ajax",
-      "homeGoals": 0,
-      "awayGoals": 0
-    },
-    {
-      "id": 565900,
-      "competition": "Bundesliga",
-      "date": "2026-12-20T16:30:00Z",
-      "status": "FINISHED",
-      "home": "Union Berlin",
-      "away": "Hoffenheim",
-      "homeGoals": 1,
-      "awayGoals": 5
-    },
-    {
-      "id": 560699,
-      "competition": "Premier League",
-      "date": "2026-12-20T16:30:00Z",
-      "status": "FINISHED",
-      "home": "Arsenal",
-      "away": "Man United",
-      "homeGoals": 3,
-      "awayGoals": 2
-    },
-    {
-      "id": 558485,
-      "competition": "Serie A",
-      "date": "2026-12-20T17:00:00Z",
-      "status": "FINISHED",
-      "home": "Genoa",
-      "away": "Udinese",
-      "homeGoals": 0,
-      "awayGoals": 2
-    },
-    {
-      "id": 564789,
-      "competition": "Primera Division",
-      "date": "2026-12-20T17:30:00Z",
-      "status": "FINISHED",
-      "home": "Getafe",
-      "away": "Levante",
-      "homeGoals": 1,
-      "awayGoals": 0
-    },
-    {
-      "id": 564790,
-      "competition": "Primera Division",
-      "date": "2026-12-20T17:30:00Z",
-      "status": "FINISHED",
-      "home": "Alavés",
-      "away": "Elche",
-      "homeGoals": 2,
-      "awayGoals": 0
-    },
-    {
-      "id": 567386,
-      "competition": "Primeira Liga",
-      "date": "2026-12-20T18:00:00Z",
-      "status": "FINISHED",
-      "home": "Amadora",
-      "away": "Marítimo",
-      "homeGoals": 1,
-      "awayGoals": 1
-    },
-    {
-      "id": 565893,
-      "competition": "Bundesliga",
-      "date": "2026-12-20T18:30:00Z",
-      "status": "FINISHED",
-      "home": "Schalke",
-      "away": "M'gladbach",
-      "homeGoals": 2,
-      "awayGoals": 1
-    },
-    {
-      "id": 558795,
-      "competition": "Eredivisie",
-      "date": "2026-12-20T19:00:00Z",
-      "status": "FINISHED",
-      "home": "PSV",
-      "away": "Zwolle",
-      "homeGoals": 1,
-      "awayGoals": 0
-    },
-    {
-      "id": 558483,
-      "competition": "Serie A",
-      "date": "2026-12-20T19:45:00Z",
-      "status": "FINISHED",
-      "home": "Atalanta",
-      "away": "Napoli",
-      "homeGoals": 2,
-      "awayGoals": 2
-    },
-    {
-      "id": 564796,
-      "competition": "Primera Division",
-      "date": "2026-12-20T20:00:00Z",
-      "status": "FINISHED",
-      "home": "Deportivo",
-      "away": "Real Madrid",
-      "homeGoals": 0,
-      "awayGoals": 3
-    },
-    {
-      "id": 567389,
-      "competition": "Primeira Liga",
-      "date": "2026-12-20T20:30:00Z",
-      "status": "FINISHED",
-      "home": "Santa Clara",
-      "away": "Vitória SC",
-      "homeGoals": 1,
-      "awayGoals": 1
     },
     {
       "id": 567383,
@@ -260,6 +20,16 @@
       "away": "SL Benfica",
       "homeGoals": 2,
       "awayGoals": 5
+    },
+    {
+      "id": 565213,
+      "competition": "Segunda División",
+      "date": "2026-12-21T19:30:00Z",
+      "status": "FINISHED",
+      "home": "Celta Vigo B",
+      "away": "Eldense",
+      "homeGoals": 1,
+      "awayGoals": 3
     },
     {
       "id": 564788,
@@ -285,7 +55,7 @@
       "id": 567387,
       "competition": "Primeira Liga",
       "date": "2026-12-21T20:45:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "home": "Famalicão",
       "away": "Porto",
       "homeGoals": 3,
@@ -298,6 +68,16 @@
       "status": "TIMED",
       "home": "Braga",
       "away": "Acad. Viseu",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": 562407,
+      "competition": "League One",
+      "date": "2026-12-22T19:45:00Z",
+      "status": "TIMED",
+      "home": "Mansfield Town",
+      "away": "Leyton Orient",
       "homeGoals": null,
       "awayGoals": null
     },
