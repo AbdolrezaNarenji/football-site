@@ -1,16 +1,6 @@
 {
-  "updatedAt": "2026-12-22T03:54:53.291Z",
+  "updatedAt": "2026-12-22T11:32:56.732Z",
   "matches": [
-    {
-      "id": 576299,
-      "competition": "A League",
-      "date": "2026-12-21T08:00:00Z",
-      "status": "FINISHED",
-      "home": "Macarthur",
-      "away": "CC Mariners",
-      "homeGoals": 2,
-      "awayGoals": 3
-    },
     {
       "id": 567383,
       "competition": "Primeira Liga",
@@ -22,14 +12,14 @@
       "awayGoals": 5
     },
     {
-      "id": 565213,
-      "competition": "Segunda División",
-      "date": "2026-12-21T19:30:00Z",
+      "id": 560701,
+      "competition": "Premier League",
+      "date": "2026-12-21T20:00:00Z",
       "status": "FINISHED",
-      "home": "Celta Vigo B",
-      "away": "Eldense",
-      "homeGoals": 1,
-      "awayGoals": 3
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "homeGoals": 0,
+      "awayGoals": 2
     },
     {
       "id": 564788,
@@ -40,16 +30,6 @@
       "away": "Real Betis",
       "homeGoals": 2,
       "awayGoals": 1
-    },
-    {
-      "id": 560701,
-      "competition": "Premier League",
-      "date": "2026-12-21T20:00:00Z",
-      "status": "FINISHED",
-      "home": "Chelsea",
-      "away": "Aston Villa",
-      "homeGoals": 0,
-      "awayGoals": 2
     },
     {
       "id": 567387,
@@ -68,16 +48,6 @@
       "status": "TIMED",
       "home": "Braga",
       "away": "Acad. Viseu",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "id": 562407,
-      "competition": "League One",
-      "date": "2026-12-22T19:45:00Z",
-      "status": "TIMED",
-      "home": "Mansfield Town",
-      "away": "Leyton Orient",
       "homeGoals": null,
       "awayGoals": null
     },
