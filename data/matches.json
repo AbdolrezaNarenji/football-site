@@ -1,95 +1,25 @@
 {
-  "updatedAt": "2026-12-22T19:17:41.869Z",
+  "updatedAt": "2026-12-23T00:28:09.448Z",
   "matches": [
-    {
-      "id": 576299,
-      "competition": "A League",
-      "date": "2026-12-21T08:00:00Z",
-      "status": "FINISHED",
-      "home": "Macarthur",
-      "away": "CC Mariners",
-      "homeGoals": 2,
-      "awayGoals": 3
-    },
-    {
-      "id": 567383,
-      "competition": "Primeira Liga",
-      "date": "2026-12-21T18:45:00Z",
-      "status": "FINISHED",
-      "home": "Rio Ave",
-      "away": "SL Benfica",
-      "homeGoals": 2,
-      "awayGoals": 5
-    },
-    {
-      "id": 565213,
-      "competition": "Segunda División",
-      "date": "2026-12-21T19:30:00Z",
-      "status": "FINISHED",
-      "home": "Celta Vigo B",
-      "away": "Eldense",
-      "homeGoals": 1,
-      "awayGoals": 3
-    },
-    {
-      "id": 564788,
-      "competition": "Primera Division",
-      "date": "2026-12-21T20:00:00Z",
-      "status": "FINISHED",
-      "home": "Athletic",
-      "away": "Real Betis",
-      "homeGoals": 2,
-      "awayGoals": 1
-    },
-    {
-      "id": 560701,
-      "competition": "Premier League",
-      "date": "2026-12-21T20:00:00Z",
-      "status": "FINISHED",
-      "home": "Chelsea",
-      "away": "Aston Villa",
-      "homeGoals": 0,
-      "awayGoals": 2
-    },
-    {
-      "id": 567387,
-      "competition": "Primeira Liga",
-      "date": "2026-12-21T20:45:00Z",
-      "status": "FINISHED",
-      "home": "Famalicão",
-      "away": "Porto",
-      "homeGoals": 3,
-      "awayGoals": 4
-    },
     {
       "id": 567384,
       "competition": "Primeira Liga",
       "date": "2026-12-22T18:45:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "home": "Braga",
       "away": "Acad. Viseu",
-      "homeGoals": 0,
-      "awayGoals": 0
-    },
-    {
-      "id": 562407,
-      "competition": "League One",
-      "date": "2026-12-22T19:45:00Z",
-      "status": "TIMED",
-      "home": "Mansfield Town",
-      "away": "Leyton Orient",
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 3,
+      "awayGoals": 2
     },
     {
       "id": 567385,
       "competition": "Primeira Liga",
       "date": "2026-12-22T20:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Sporting CP",
       "away": "Estoril Praia",
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 3,
+      "awayGoals": 1
     }
   ]
 }
