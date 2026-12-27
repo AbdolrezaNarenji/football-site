@@ -1,16 +1,6 @@
 {
-  "updatedAt": "2026-12-27T07:10:49.897Z",
+  "updatedAt": "2026-12-27T14:31:56.227Z",
   "matches": [
-    {
-      "id": 562026,
-      "competition": "Championship",
-      "date": "2026-12-26T12:30:00Z",
-      "status": "FINISHED",
-      "home": "Sheffield Utd",
-      "away": "Middlesbrough",
-      "homeGoals": 1,
-      "awayGoals": 0
-    },
     {
       "id": 562025,
       "competition": "Championship",
@@ -30,6 +20,76 @@
       "away": "Leeds United",
       "homeGoals": 2,
       "awayGoals": 0
+    },
+    {
+      "id": 562026,
+      "competition": "Championship",
+      "date": "2026-12-26T12:30:00Z",
+      "status": "FINISHED",
+      "home": "Sheffield Utd",
+      "away": "Middlesbrough",
+      "homeGoals": 1,
+      "awayGoals": 0
+    },
+    {
+      "id": 562027,
+      "competition": "Championship",
+      "date": "2026-12-26T15:00:00Z",
+      "status": "FINISHED",
+      "home": "Portsmouth",
+      "away": "Watford",
+      "homeGoals": 4,
+      "awayGoals": 4
+    },
+    {
+      "id": 562033,
+      "competition": "Championship",
+      "date": "2026-12-26T15:00:00Z",
+      "status": "FINISHED",
+      "home": "Cardiff",
+      "away": "Millwall",
+      "homeGoals": 0,
+      "awayGoals": 1
+    },
+    {
+      "id": 562029,
+      "competition": "Championship",
+      "date": "2026-12-26T15:00:00Z",
+      "status": "FINISHED",
+      "home": "West Ham",
+      "away": "Norwich",
+      "homeGoals": 1,
+      "awayGoals": 1
+    },
+    {
+      "id": 562035,
+      "competition": "Championship",
+      "date": "2026-12-26T15:00:00Z",
+      "status": "FINISHED",
+      "home": "Preston NE",
+      "away": "Derby County",
+      "homeGoals": 1,
+      "awayGoals": 1
+    },
+    {
+      "id": 562031,
+      "competition": "Championship",
+      "date": "2026-12-26T15:00:00Z",
+      "status": "FINISHED",
+      "home": "QPR",
+      "away": "Bristol City",
+      "homeGoals": 1,
+      "awayGoals": 1
+    },
+    {
+      "id": 560708,
+      "competition": "Premier League",
+      "date": "2026-12-26T15:00:00Z",
+      "status": "FINISHED",
+      "home": "Fulham",
+      "away": "Brighton Hove",
+      "homeGoals": 0,
+      "awayGoals": 4
     },
     {
       "id": 562032,
@@ -112,66 +172,6 @@
       "awayGoals": 1
     },
     {
-      "id": 560708,
-      "competition": "Premier League",
-      "date": "2026-12-26T15:00:00Z",
-      "status": "FINISHED",
-      "home": "Fulham",
-      "away": "Brighton Hove",
-      "homeGoals": 0,
-      "awayGoals": 4
-    },
-    {
-      "id": 562027,
-      "competition": "Championship",
-      "date": "2026-12-26T15:00:00Z",
-      "status": "FINISHED",
-      "home": "Portsmouth",
-      "away": "Watford",
-      "homeGoals": 4,
-      "awayGoals": 4
-    },
-    {
-      "id": 562033,
-      "competition": "Championship",
-      "date": "2026-12-26T15:00:00Z",
-      "status": "FINISHED",
-      "home": "Cardiff",
-      "away": "Millwall",
-      "homeGoals": 0,
-      "awayGoals": 1
-    },
-    {
-      "id": 562029,
-      "competition": "Championship",
-      "date": "2026-12-26T15:00:00Z",
-      "status": "FINISHED",
-      "home": "West Ham",
-      "away": "Norwich",
-      "homeGoals": 1,
-      "awayGoals": 1
-    },
-    {
-      "id": 562035,
-      "competition": "Championship",
-      "date": "2026-12-26T15:00:00Z",
-      "status": "FINISHED",
-      "home": "Preston NE",
-      "away": "Derby County",
-      "homeGoals": 1,
-      "awayGoals": 1
-    },
-    {
-      "id": 562031,
-      "competition": "Championship",
-      "date": "2026-12-26T15:00:00Z",
-      "status": "FINISHED",
-      "home": "QPR",
-      "away": "Bristol City",
-      "homeGoals": 1,
-      "awayGoals": 1
-    },
-    {
       "id": 560710,
       "competition": "Premier League",
       "date": "2026-12-26T17:30:00Z",
@@ -195,11 +195,11 @@
       "id": 560706,
       "competition": "Premier League",
       "date": "2026-12-27T14:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "home": "Coventry City",
       "away": "Chelsea",
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 0,
+      "awayGoals": 1
     },
     {
       "id": 567395,
@@ -282,6 +282,16 @@
       "awayGoals": null
     },
     {
+      "id": 560716,
+      "competition": "Premier League",
+      "date": "2026-12-29T19:30:00Z",
+      "status": "TIMED",
+      "home": "Hull City",
+      "away": "Leeds United",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
       "id": 560719,
       "competition": "Premier League",
       "date": "2026-12-29T19:30:00Z",
@@ -292,12 +302,42 @@
       "awayGoals": null
     },
     {
-      "id": 560716,
-      "competition": "Premier League",
-      "date": "2026-12-29T19:30:00Z",
-      "status": "TIMED",
-      "home": "Hull City",
-      "away": "Leeds United",
+      "id": 562037,
+      "competition": "Championship",
+      "date": "2026-12-29T19:45:00Z",
+      "status": "SCHEDULED",
+      "home": "West Brom",
+      "away": "Preston NE",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": 562047,
+      "competition": "Championship",
+      "date": "2026-12-29T19:45:00Z",
+      "status": "SCHEDULED",
+      "home": "Bristol City",
+      "away": "Stoke",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": 562043,
+      "competition": "Championship",
+      "date": "2026-12-29T19:45:00Z",
+      "status": "SCHEDULED",
+      "home": "Burnley",
+      "away": "Lincoln City",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": 562039,
+      "competition": "Championship",
+      "date": "2026-12-29T19:45:00Z",
+      "status": "SCHEDULED",
+      "home": "Swansea",
+      "away": "QPR",
       "homeGoals": null,
       "awayGoals": null
     },
@@ -348,46 +388,6 @@
       "status": "SCHEDULED",
       "home": "Middlesbrough",
       "away": "Bolton",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "id": 562037,
-      "competition": "Championship",
-      "date": "2026-12-29T19:45:00Z",
-      "status": "SCHEDULED",
-      "home": "West Brom",
-      "away": "Preston NE",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "id": 562047,
-      "competition": "Championship",
-      "date": "2026-12-29T19:45:00Z",
-      "status": "SCHEDULED",
-      "home": "Bristol City",
-      "away": "Stoke",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "id": 562043,
-      "competition": "Championship",
-      "date": "2026-12-29T19:45:00Z",
-      "status": "SCHEDULED",
-      "home": "Burnley",
-      "away": "Lincoln City",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "id": 562039,
-      "competition": "Championship",
-      "date": "2026-12-29T19:45:00Z",
-      "status": "SCHEDULED",
-      "home": "Swansea",
-      "away": "QPR",
       "homeGoals": null,
       "awayGoals": null
     },
