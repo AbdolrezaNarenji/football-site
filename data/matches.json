@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T09:30:24.163Z",
+  "updatedAt": "2026-12-29T17:58:15.696Z",
   "matches": [
     {
       "id": 567399,
@@ -72,16 +72,6 @@
       "awayGoals": null
     },
     {
-      "id": 562038,
-      "competition": "Championship",
-      "date": "2026-12-29T19:45:00Z",
-      "status": "SCHEDULED",
-      "home": "Derby County",
-      "away": "Sheffield Utd",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
       "id": 562048,
       "competition": "Championship",
       "date": "2026-12-29T19:45:00Z",
@@ -122,12 +112,12 @@
       "awayGoals": null
     },
     {
-      "id": 562043,
+      "id": 562038,
       "competition": "Championship",
       "date": "2026-12-29T19:45:00Z",
       "status": "SCHEDULED",
-      "home": "Burnley",
-      "away": "Lincoln City",
+      "home": "Derby County",
+      "away": "Sheffield Utd",
       "homeGoals": null,
       "awayGoals": null
     },
@@ -158,6 +148,16 @@
       "status": "SCHEDULED",
       "home": "Bristol City",
       "away": "Stoke",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": 562043,
+      "competition": "Championship",
+      "date": "2026-12-29T19:45:00Z",
+      "status": "SCHEDULED",
+      "home": "Burnley",
+      "away": "Lincoln City",
       "homeGoals": null,
       "awayGoals": null
     },
