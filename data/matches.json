@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T06:18:58.968Z",
+  "updatedAt": "2026-12-30T15:04:58.939Z",
   "matches": [
     {
       "id": 562044,
@@ -42,6 +42,26 @@
       "awayGoals": 1
     },
     {
+      "id": 562042,
+      "competition": "Championship",
+      "date": "2026-12-29T19:45:00Z",
+      "status": "FINISHED",
+      "home": "Norwich",
+      "away": "Charlton",
+      "homeGoals": 1,
+      "awayGoals": 0
+    },
+    {
+      "id": 562038,
+      "competition": "Championship",
+      "date": "2026-12-29T19:45:00Z",
+      "status": "FINISHED",
+      "home": "Derby County",
+      "away": "Sheffield Utd",
+      "homeGoals": 2,
+      "awayGoals": 2
+    },
+    {
       "id": 562048,
       "competition": "Championship",
       "date": "2026-12-29T19:45:00Z",
@@ -69,36 +89,6 @@
       "home": "Middlesbrough",
       "away": "Bolton",
       "homeGoals": 3,
-      "awayGoals": 2
-    },
-    {
-      "id": 562042,
-      "competition": "Championship",
-      "date": "2026-12-29T19:45:00Z",
-      "status": "FINISHED",
-      "home": "Norwich",
-      "away": "Charlton",
-      "homeGoals": 1,
-      "awayGoals": 0
-    },
-    {
-      "id": 562038,
-      "competition": "Championship",
-      "date": "2026-12-29T19:45:00Z",
-      "status": "FINISHED",
-      "home": "Derby County",
-      "away": "Sheffield Utd",
-      "homeGoals": 2,
-      "awayGoals": 2
-    },
-    {
-      "id": 562039,
-      "competition": "Championship",
-      "date": "2026-12-29T19:45:00Z",
-      "status": "FINISHED",
-      "home": "Swansea",
-      "away": "QPR",
-      "homeGoals": 2,
       "awayGoals": 2
     },
     {
@@ -130,6 +120,16 @@
       "away": "Lincoln City",
       "homeGoals": 1,
       "awayGoals": 0
+    },
+    {
+      "id": 562039,
+      "competition": "Championship",
+      "date": "2026-12-29T19:45:00Z",
+      "status": "FINISHED",
+      "home": "Swansea",
+      "away": "QPR",
+      "homeGoals": 2,
+      "awayGoals": 2
     },
     {
       "id": 562045,
@@ -182,6 +182,16 @@
       "awayGoals": null
     },
     {
+      "id": 560715,
+      "competition": "Premier League",
+      "date": "2026-12-30T19:30:00Z",
+      "status": "TIMED",
+      "home": "Newcastle",
+      "away": "Nottingham",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
       "id": 560721,
       "competition": "Premier League",
       "date": "2026-12-30T19:30:00Z",
@@ -208,16 +218,6 @@
       "status": "TIMED",
       "home": "Coventry City",
       "away": "Brentford",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "id": 560715,
-      "competition": "Premier League",
-      "date": "2026-12-30T19:30:00Z",
-      "status": "TIMED",
-      "home": "Newcastle",
-      "away": "Nottingham",
       "homeGoals": null,
       "awayGoals": null
     },
@@ -312,6 +312,16 @@
       "awayGoals": null
     },
     {
+      "id": 562057,
+      "competition": "Championship",
+      "date": "2027-01-01T15:00:00Z",
+      "status": "SCHEDULED",
+      "home": "Swansea",
+      "away": "Charlton",
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
       "id": 562053,
       "competition": "Championship",
       "date": "2027-01-01T15:00:00Z",
@@ -348,16 +358,6 @@
       "status": "SCHEDULED",
       "home": "Watford",
       "away": "QPR",
-      "homeGoals": null,
-      "awayGoals": null
-    },
-    {
-      "id": 562057,
-      "competition": "Championship",
-      "date": "2027-01-01T15:00:00Z",
-      "status": "SCHEDULED",
-      "home": "Swansea",
-      "away": "Charlton",
       "homeGoals": null,
       "awayGoals": null
     },
