@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T11:27:09.580Z",
+  "updatedAt": "2027-01-02T18:21:21.084Z",
   "matches": [
     {
       "id": 562059,
@@ -10,16 +10,6 @@
       "away": "Wolverhampton",
       "homeGoals": 2,
       "awayGoals": 0
-    },
-    {
-      "id": 562060,
-      "competition": "Championship",
-      "date": "2027-01-01T15:00:00Z",
-      "status": "FINISHED",
-      "home": "Bristol City",
-      "away": "West Ham",
-      "homeGoals": 1,
-      "awayGoals": 2
     },
     {
       "id": 562056,
@@ -60,6 +50,16 @@
       "away": "Cardiff",
       "homeGoals": 2,
       "awayGoals": 1
+    },
+    {
+      "id": 562060,
+      "competition": "Championship",
+      "date": "2027-01-01T15:00:00Z",
+      "status": "FINISHED",
+      "home": "Bristol City",
+      "away": "West Ham",
+      "homeGoals": 1,
+      "awayGoals": 2
     },
     {
       "id": 562051,
@@ -135,151 +135,151 @@
       "id": 558473,
       "competition": "Serie A",
       "date": "2027-01-02T11:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Cagliari",
       "away": "Genoa",
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 2,
+      "awayGoals": 1
     },
     {
       "id": 560730,
       "competition": "Premier League",
       "date": "2027-01-02T12:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Brighton Hove",
       "away": "Man United",
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 4,
+      "awayGoals": 2
     },
     {
       "id": 564807,
       "competition": "Primera Division",
       "date": "2027-01-02T13:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Rayo Vallecano",
       "away": "Atleti",
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 1,
+      "awayGoals": 2
     },
     {
       "id": 558474,
       "competition": "Serie A",
       "date": "2027-01-02T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Torino",
       "away": "Venezia FC",
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 2,
+      "awayGoals": 1
     },
     {
       "id": 558478,
       "competition": "Serie A",
       "date": "2027-01-02T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Fiorentina",
       "away": "Lazio",
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 5,
+      "awayGoals": 2
     },
     {
       "id": 560727,
       "competition": "Premier League",
       "date": "2027-01-02T15:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Liverpool",
       "away": "Coventry City",
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 2,
+      "awayGoals": 1
     },
     {
       "id": 560723,
       "competition": "Premier League",
       "date": "2027-01-02T15:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Brentford",
       "away": "Crystal Palace",
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 4,
+      "awayGoals": 4
     },
     {
       "id": 560729,
       "competition": "Premier League",
       "date": "2027-01-02T15:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Nottingham",
       "away": "Fulham",
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 1,
+      "awayGoals": 0
     },
     {
       "id": 560725,
       "competition": "Premier League",
       "date": "2027-01-02T15:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Arsenal",
       "away": "Ipswich Town",
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 2,
+      "awayGoals": 0
     },
     {
       "id": 560726,
       "competition": "Premier League",
       "date": "2027-01-02T15:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Sunderland",
       "away": "Hull City",
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 0,
+      "awayGoals": 1
     },
     {
       "id": 564800,
       "competition": "Primera Division",
       "date": "2027-01-02T15:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Levante",
       "away": "Valencia",
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 0,
+      "awayGoals": 0
     },
     {
       "id": 559587,
       "competition": "Ligue 1",
       "date": "2027-01-02T16:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Brest",
       "away": "Marseille",
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 2,
+      "awayGoals": 1
     },
     {
       "id": 558471,
       "competition": "Serie A",
       "date": "2027-01-02T17:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "home": "Roma",
       "away": "Frosinone",
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 2,
+      "awayGoals": 1
     },
     {
       "id": 564799,
       "competition": "Primera Division",
       "date": "2027-01-02T17:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "home": "Real Sociedad",
       "away": "Osasuna",
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 0,
+      "awayGoals": 1
     },
     {
       "id": 560722,
       "competition": "Premier League",
       "date": "2027-01-02T17:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "home": "Bournemouth",
       "away": "Aston Villa",
-      "homeGoals": null,
-      "awayGoals": null
+      "homeGoals": 1,
+      "awayGoals": 0
     },
     {
       "id": 558475,
